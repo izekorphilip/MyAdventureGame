@@ -1,0 +1,14 @@
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\bin\Debug\net9.0\MyGameApp.exe
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\bin\Debug\net9.0\MyGameApp.deps.json
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\bin\Debug\net9.0\MyGameApp.runtimeconfig.json
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\bin\Debug\net9.0\MyGameApp.dll
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\bin\Debug\net9.0\MyGameApp.pdb
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\obj\Debug\net9.0\MyGameApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\obj\Debug\net9.0\MyGameApp.AssemblyInfoInputs.cache
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\obj\Debug\net9.0\MyGameApp.AssemblyInfo.cs
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\obj\Debug\net9.0\MyGameApp.csproj.CoreCompileInputs.cache
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\obj\Debug\net9.0\MyGameApp.dll
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\obj\Debug\net9.0\refint\MyGameApp.dll
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\obj\Debug\net9.0\MyGameApp.pdb
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\obj\Debug\net9.0\MyGameApp.genruntimeconfig.cache
+C:\Users\HSEF\OneDrive\Documents\My Code Room\C#\MyGameApp\obj\Debug\net9.0\ref\MyGameApp.dll
